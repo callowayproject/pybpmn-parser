@@ -1,5 +1,134 @@
 # Changelog
 
+## 0.3.2 (2026-12-28)
+
+[Compare the full difference.](https://github.com/callowayproject/pybpmn-parser/compare/0.3.1...0.3.2)
+
+### Other
+
+- Bump the github-actions group across 1 directory with 6 updates. [31e3e83](https://github.com/callowayproject/pybpmn-parser/commit/31e3e83e735fe144a9bfa18db8556577e6701c77)
+
+  Bumps the github-actions group with 6 updates in the / directory:
+
+  | Package | From | To |
+  | --- | --- | --- |
+  | [actions/download-artifact](https://github.com/actions/download-artifact) | `7` | `8` |
+  | [docker/login-action](https://github.com/docker/login-action) | `3` | `4` |
+  | [docker/metadata-action](https://github.com/docker/metadata-action) | `5` | `6` |
+  | [docker/build-push-action](https://github.com/docker/build-push-action) | `6` | `7` |
+  | [actions/attest-build-provenance](https://github.com/actions/attest-build-provenance) | `3` | `4` |
+  | [softprops/action-gh-release](https://github.com/softprops/action-gh-release) | `2` | `3` |
+
+  Updates `actions/download-artifact` from 7 to 8
+
+  - [Release notes](https://github.com/actions/download-artifact/releases)
+  - [Commits](https://github.com/actions/download-artifact/compare/v7...v8)
+
+  Updates `docker/login-action` from 3 to 4
+
+  - [Release notes](https://github.com/docker/login-action/releases)
+  - [Commits](https://github.com/docker/login-action/compare/v3...v4)
+
+  Updates `docker/metadata-action` from 5 to 6
+
+  - [Release notes](https://github.com/docker/metadata-action/releases)
+  - [Commits](https://github.com/docker/metadata-action/compare/v5...v6)
+
+  Updates `docker/build-push-action` from 6 to 7
+
+  - [Release notes](https://github.com/docker/build-push-action/releases)
+  - [Commits](https://github.com/docker/build-push-action/compare/v6...v7)
+
+  Updates `actions/attest-build-provenance` from 3 to 4
+
+  - [Release notes](https://github.com/actions/attest-build-provenance/releases)
+  - [Changelog](https://github.com/actions/attest-build-provenance/blob/main/RELEASE.md)
+  - [Commits](https://github.com/actions/attest-build-provenance/compare/v3...v4)
+
+  Updates `softprops/action-gh-release` from 2 to 3
+
+  - [Changelog](https://github.com/softprops/action-gh-release/blob/master/CHANGELOG.md)
+  - [Commits](https://github.com/softprops/action-gh-release/compare/v2...v3)
+
+  ______________________________________________________________________
+
+  **updated-dependencies:** - dependency-name: actions/download-artifact
+  dependency-version: '8'
+  dependency-type: direct:production
+  update-type: version-update:semver-major
+  dependency-group: github-actions
+
+  **signed-off-by:** dependabot[bot] <support@github.com>
+
+- Give the tests a read-only token. [9ea424c](https://github.com/callowayproject/pybpmn-parser/commit/9ea424ca0b5f37e3745b48ec6485d32c910ce7f7)
+
+- Set up the shared GitHub workflows. [b6f5989](https://github.com/callowayproject/pybpmn-parser/commit/b6f5989e129eae2bf93e6d5c1e16dd1c93dc6593)
+
+### Updates
+
+- Update xmltodict requirement from >=0.14.2 to >=1.1.1. [71bd6b1](https://github.com/callowayproject/pybpmn-parser/commit/71bd6b16bfa1f7e934c3bb795ea40b3a2a064251)
+
+  Updates the requirements on [xmltodict](https://github.com/martinblech/xmltodict) to permit the latest version.
+
+  - [Release notes](https://github.com/martinblech/xmltodict/releases)
+  - [Changelog](https://github.com/martinblech/xmltodict/blob/master/CHANGELOG.md)
+  - [Commits](https://github.com/martinblech/xmltodict/compare/v0.14.2...v1.1.1)
+
+  ______________________________________________________________________
+
+  **updated-dependencies:** - dependency-name: xmltodict
+  dependency-version: 1.0.4
+  dependency-type: direct:production
+
+  **signed-off-by:** dependabot[bot] <support@github.com>
+
+- Update black requirement from >=23.3.0 to >=26.12.0. [536f79c](https://github.com/callowayproject/pybpmn-parser/commit/536f79cbf7423de3bb88ff685324ae4f61456990)
+
+  Updates the requirements on [black](https://github.com/psf/black) to permit the latest version.
+
+  - [Release notes](https://github.com/psf/black/releases)
+  - [Changelog](https://github.com/psf/black/blob/main/CHANGES.md)
+  - [Commits](https://github.com/psf/black/compare/23.3.0...26.12.0)
+
+  ______________________________________________________________________
+
+  **updated-dependencies:** - dependency-name: black
+  dependency-version: 26.3.1
+  dependency-type: direct:development
+
+  **signed-off-by:** dependabot[bot] <support@github.com>
+
+- Update mkdocs-section-index requirement from >=0.3.5 to >=0.3.12. [7d0dc71](https://github.com/callowayproject/pybpmn-parser/commit/7d0dc71be828f2b59730e8e35a23abbbb421164f)
+
+  Updates the requirements on [mkdocs-section-index](https://github.com/oprypin/mkdocs-section-index) to permit the latest version.
+
+  - [Release notes](https://github.com/oprypin/mkdocs-section-index/releases)
+  - [Commits](https://github.com/oprypin/mkdocs-section-index/compare/v0.3.5...v0.3.12)
+
+  ______________________________________________________________________
+
+  **updated-dependencies:** - dependency-name: mkdocs-section-index
+  dependency-version: 0.3.11
+  dependency-type: direct:development
+
+  **signed-off-by:** dependabot[bot] <support@github.com>
+
+- Update pydantic requirement from >=2.11.9 to >=2.14.4. [310cdd8](https://github.com/callowayproject/pybpmn-parser/commit/310cdd8cf67be7800d657c7b81cf34c5af8d68c5)
+
+  Updates the requirements on [pydantic](https://github.com/pydantic/pydantic) to permit the latest version.
+
+  - [Release notes](https://github.com/pydantic/pydantic/releases)
+  - [Changelog](https://github.com/pydantic/pydantic/blob/main/HISTORY.md)
+  - [Commits](https://github.com/pydantic/pydantic/compare/v2.11.9...v2.14.4)
+
+  ______________________________________________________________________
+
+  **updated-dependencies:** - dependency-name: pydantic
+  dependency-version: 2.13.0
+  dependency-type: direct:production
+
+  **signed-off-by:** dependabot[bot] <support@github.com>
+
 ## 0.3.1 (2026-01-07)
 
 [Compare the full difference.](https://github.com/callowayproject/pybpmn-parser/compare/0.3.0...0.3.1)
