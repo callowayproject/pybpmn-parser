@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.3.3 (2026-12-28)
+
+[Compare the full difference.](https://github.com/callowayproject/pybpmn-parser/compare/0.3.2...0.3.3)
+
+### Updates
+
+- Update mkdocs-literate-nav requirement from >=0.6.0 to >=0.6.3. [379aa80](https://github.com/callowayproject/pybpmn-parser/commit/379aa80a35ed873371a4f0a04aaa3706778f9867)
+
+  Updates the requirements on [mkdocs-literate-nav](https://github.com/oprypin/mkdocs-literate-nav) to permit the latest version.
+
+  - [Release notes](https://github.com/oprypin/mkdocs-literate-nav/releases)
+  - [Commits](https://github.com/oprypin/mkdocs-literate-nav/compare/v0.6.0...v0.6.3)
+
+  ______________________________________________________________________
+
+  **updated-dependencies:** - dependency-name: mkdocs-literate-nav
+  dependency-version: 0.6.3
+  dependency-type: direct:development
+
+  **signed-off-by:** dependabot[bot] <support@github.com>
+
 ## 0.3.2 (2026-12-28)
 
 [Compare the full difference.](https://github.com/callowayproject/pybpmn-parser/compare/0.3.1...0.3.2)
